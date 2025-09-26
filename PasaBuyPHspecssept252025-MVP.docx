@@ -1,0 +1,396 @@
+High-Level Functional Specification for a
+PasaBuy PH Platform
+● Application Name: PasaBuy PH
+● Subtitle: A Peer-to-Peer Marketplace for Local & International
+Shopping
+● Tagline: "Anything. Anywhere. By Anyone."
+The proposed platform, named PasaBuy PH, is a hybrid peer-to-peer
+shopping and delivery service that enables users to request and fulfill item
+purchases from both local stores and international destinations. The concept
+merges the real-time, errand-based convenience of local Pasabuy services
+with the unique, travel-powered sourcing model popularized by peer-to-
+peer (P2P) international shopping services. It is designed to provide
+users access to hard-to-find products from across the street—or across the
+world.
+There are two primary user roles: Pasabuy-er, who post item requests, and
+Shop-er, who fulfill them. Shop-er can take on requests within their local
+area or during their international travels, depending on their availability and
+proximity to the product’s origin. This combined role allows for flexibility and
+scalability, empowering users to fulfill requests either during a grocery run, a
+trip to the mall, or a vacation abroad.
+The core feature is a request-and-offer system. Pasabuy-er create an
+item request by entering product details, including name, description,
+estimated price, quantity, photo, and any special instructions. For local
+requests, they can specify the store, market, or mall, along with the desired
+delivery timeframe. For international requests, the destination country and
+preferred delivery window are selected, typically tied to the returning date of
+a travelling Shop-er.
+Shop-er browsing the marketplace can view available requests and submit
+offers. Each offer includes a proposed service fee or reward, expected
+delivery date, and any personal notes (e.g., “I'll be flying back from Japan on
+May 12th”). Pasabuy-er can review multiple offers, engage in a built-in chat
+system to clarify details, and accept the most suitable one.
+The platform offers real-time notifications, and order status updates such
+as “Item Purchased,” “Traveller Returning,” and “Ready for Delivery.”
+Delivery methods include door-to-door courier, personal meet-ups, or third-
+party logistics options.
+To ensure user safety and accountability, identity verification, a rating
+and review system, and dispute resolution tools are built-in. The admin
+
+--- PAGE 1 ---
+
+team has full backend control, including request moderation, user
+management, analytics, and financial settings. A community flag/report
+feature also helps maintain quality control.
+The Problem
+● Limited access to international goods
+● Busy people need help with errands and shopping
+● No single platform combines local & global peer-to-peer buying
+● Sellers getting bogus buyers (fake reservations, no-shows).
+● Handling and maintaining inventory (messy tracking of who
+ordered what, how many slots left, etc.).
+● Buyers hesitant about seller legitimacy (trust issues, scams).
+The Solution
+● A unified platform connecting Pasabuy-er with trusted "Shop-ers"
+● Shop-er fulfill item requests locally or during international travel
+● Account verification: Require ID/KYC (similar to GCash, ShopeePay,
+Grab) to reduce bogus buyers/sellers.
+● Deposit / Prepayment option: Buyers secure their slot with partial
+or full payment in-app, refundable only under certain rules.
+● Reputation system: Ratings + reviews + transaction history to build
+trust (both for buyers and sellers).
+○ Verified seller badge: For sellers with consistent, legit
+transactions.
+● Smart Inventory & Order Tracking.
+○ Automated order slots: Seller sets available stocks/slots, and
+the app automatically deducts when buyers place orders.
+○ Real-time inventory updates: Prevents overbooking and
+mismanagement.
+○ Consolidated buyer list: Seller gets a clean dashboard
+showing:
+■ Who ordered
+■ Quantity
+■ Paid / unpaid status
+● In-app chat & order updates: Buyers get status updates (e.g., “Item
+purchased,” “In transit,” “Ready for pickup/delivery”).
+How It Works
+
+--- PAGE 2 ---
+
+1. Pasabuy-er posts an item
+– Groceries, food, local store items, or even products from abroad.
+2. Shop-er/Traveller accepts the request
+– A nearby Shop-er for local items, or a traveller headed abroad for
+international requests.
+3. Shop-er/Traveller purchases the item
+– Buys locally or while abroad.
+4. Item is delivered to the Pasabuy-er
+– Direct handoff, courier, or delivery upon return from travel.
+5. Pasabuy-er confirms receipt
+– Confirms item condition and successful delivery.
+6. Review & Feedback
+– Pasabuy-er and Shop-er/traveller rate each other and leave feedback
+to build trust and credibility.
+The Pasabuy-er Role
+● One role: Pasabuy-er is the requester – posts items they want from
+local stores or abroad.
+● Convenient access to goods – get items without the hassle of going out
+or traveling.
+The Shop-er Role
+● One role: Shop-er fulfill both local and international requests
+● Earn money through tips and rewards
+● Flexible opportunities to earn while shopping or traveling
+Monetization Model
+● Commission on each transaction
+● Premium Shop-er subscriptions
+● Featured request placements
+● Optional tipping system
+🌍🛍️ High-Level Functional Specification
+
+--- PAGE 3 ---
+
+PasaBuy PH: A Peer-to-Peer Marketplace for Global and Local Buying
+PasaBuy PH is a hybrid peer-to-peer shopping and delivery platform that
+allows users to request items from both local areas and international
+destinations. It combines the on-demand, errand-style functionality of local
+pasabuy services with the travel-powered sourcing model of platforms —
+while introducing a powerful new feature: “Trip Posts” where users can list
+upcoming destinations and accept item requests from others.
+🎯 Core Concept
+PasaBuy PH connects two types of users:
+● Pasabuy-er, who want to buy something locally or from another
+country.
+● Shop-er, who can fulfill those requests by running local errands or
+traveling to the specified destination.
+What sets PasaBuy PH apart is its flexibility: anyone can become a Shop-er,
+whether they’re heading to the grocery store or flying to Seoul for the
+weekend. Users can now post their travel plans, allowing the community
+to request items from that location.
+👥 User Roles
+1. Pasabuy-er
+● Posts item requests, either for local errands or international sourcing.
+● Can browse “Upcoming Trips” and send specific item requests to
+travelers.
+● Confirms delivery.
+2. Shop-er
+● Fulfills item requests, whether locally or while traveling.
+● Posts upcoming trips (e.g., “Going to Tokyo, May 1–10”) to receive
+requests in advance.
+● Earns rewards or tips per transaction.
+📦 Key Use Cases
+🛒 Local and International Pasabuy
+● Pasabuy-er posts a need for groceries, medicine, or other local items.
+
+--- PAGE 4 ---
+
+● Shop-er nearby accepts and delivers same-day or scheduled.
+● Pasabuy-er wants an item from a foreign country (e.g., Uniqlo Japan,
+Korean skincare).
+● Shop-er traveling to that country makes an offer to bring it back.
+🌍 Trip Posts
+● Shop-er posts upcoming travel plans, including:
+○ Destination
+○ Travel dates
+○ Available luggage space
+● Pasabuy-er browse trips and submit item requests based on location.
+🧰 Feature Breakdown
+🔐 User Accounts
+● Sign-up/login (email, mobile, social auth)
+● Verified identity & user profile
+● Guest user can browse the app in read only mode, other features will
+be available once logged-in
+● Role toggle: Shop-er / Pasabuy-er / Both
+● Ratings & reviews
+📝 Posting Requests
+● Title, item description, photo, estimated price, remarks
+● Choose between:
+○ Local (with store/pickup info)
+○ International (with country/city tag)
+● Delivery method: Meet-up or courier
+● Deadline for needed item
+● Optional tip or budget add-on
+● Commission or Reward
+📍 Posting Trips
+● “I’m going to…” form
+○ Destination
+○ Travel dates
+○ Space available
+○ Trip visibility (public or friends only)
+● Notifications when matching requests are posted
+💬 Offers & Communication
+
+--- PAGE 5 ---
+
+● Shop-er browse open requests and submit offers
+○ Proposed fee/tip
+○ Delivery ETA
+● Pasabuy-er can accept, decline, or message
+● In-app chat for negotiation and updates
+🔔 Real-Time Notifications
+● New offers, trip matches, status updates
+● Delivery and pickup reminders
+📦 Order Tracking
+● Manual status updates
+○ New (new request, open for bidding from buyers)
+○ Matched (Pasabuy-er has selected a buyer and agreed on the
+buying terms)
+○ Confirmed (place holder, can just be thesame as Matched)
+○ Item Bought
+○ Back in PH
+○ Ready for Delivery
+○ Delivered
+○ Closed
+⚖ Trust & Safety
+● Verified IDs
+● Admin support for disputes
+● Ratings, reports, and user reliability scores
+📣 Summary
+PasaBuy PH bridges the gap between personal shopping and global
+sourcing by empowering users to help each other—whether they’re grabbing
+milk from the corner store or flying home from Paris. With the addition of
+trip-based sourcing, PasaBuy PH becomes a uniquely powerful, flexible,
+and community-driven commerce experience that brings the world within
+reach.
+Product Requirements Document (PRD)
+🛍️ Product Name: PasaBuy PH
+
+--- PAGE 6 ---
+
+📌 Overview
+PasaBuy PH is a peer-to-peer shopping platform where users can request
+and deliver items either locally (e.g., groceries, pasabuy) or internationally
+(via travelers). This platform enables users to post item requests and trip
+announcements, facilitating connections between people who need specific
+items and those who can procure them.
+🎯 Goals
+● Allow users to post item requests (local or international)
+● Allow users to post upcoming travel plans
+● Enable basic interaction between Pasabuy-er and travelers (Shop-er)
+● Ensure a minimal, functional user interface for early-stage testing
+👤 User Roles
+● Pasabuy-er: A user who wants to obtain an item, either locally or from
+abroad
+● Shop-er: A user who can fulfill item requests while traveling or running
+errands
+🧩 Core Features
+1. Post an Item Request
+Inputs:
+● City and Country
+● Item Description
+● Pickup Location (City/Country)
+● Deadline (date item is needed)
+● Estimated Budget
+Expected Outcome:
+● Item request is stored and acknowledged (e.g., via confirmation alert
+or notification)
+2. Post a Trip
+Inputs:
+● Destination (City/Country)
+● Travel Dates (start and end, or free-text)
+● Available Luggage Space (in kg)
+Expected Outcome:
+
+--- PAGE 7 ---
+
+● Trip is made visible to the platform (e.g., for future item matching)
+3. Confirmation of Submission
+Behavior:
+● A confirmation (e.g., alert or message) is shown after submission of a
+request or trip
+🖥️ Interface Requirements
+Forms
+● Clean, user-friendly input forms for both item requests and trip posts
+● Required fields must be validated
+● No need for user authentication in this version (assume
+prototype/demo stage)
+UI/UX
+● Progressive web app
+● Mobile-responsive layout
+● Simple design with clear hierarchy of information
+● Visual emphasis on the two primary actions: Post Request, Post Trip
+🛠️ Non-Functional Requirements
+● Must be technology-agnostic (should work with any modern
+frontend/backend setup)
+● Must be modular (each feature should be self-contained for easy
+scaling)
+● Performance optimized for fast load times
+● No persistent backend storage required at this stage (optional
+enhancement)
+📦 Other Requirements
+● Display a feed of posted requests and upcoming trips
+● Enable in-app messaging between users
+● Implement a basic user authentication system
+● Add sorting/filtering features for trips and requests
+Shop-er View
+The app provides sellers with powerful tools to make pasabuy management
+easier, faster, and more profitable:
+
+--- PAGE 8 ---
+
+1. Smart Inventory Management
+○ Upload full inventory lists instead of manually posting each item.
+○ Auto-update stock levels as buyers place orders.
+2. Professional Seller Profile
+○ Public profile page that builds credibility and trust.
+○ Shareable direct link (e.g., pasabuyph.com/japanonlineseller) for
+easy promotion on social media or chat groups.
+○ Option to showcase ratings, reviews, and transaction history.
+3. GPS-Powered Shopping & Delivery Planner
+○ Integrated map that shows:
+■ Items to buy and their store locations.
+■ Delivery addresses of buyers.
+○ Optimized route planning:
+■ View stores and delivery points on a single map.
+■ Identify which stores are near each other.
+■ Plan shopping and delivery routes efficiently to save time
+and costs.
+4. Seller-First Features (to make the app a must-use for sellers)
+○ Order dashboard that consolidates all buyer requests, payment
+status, and delivery progress.
+○ Option to message buyers directly within the app.
+Pasabuy-er View
+The app gives buyers a secure and convenient way to join pasabuy
+confidently, while ensuring transparency at every step:
+1. Seamless Item Requests
+
+--- PAGE 9 ---
+
+○ Post specific items you need (local or international).
+○ Browse seller inventories and available pasabuy offers.
+○ Save favorite sellers for quick repeat orders.
+2. Trust & Transparency
+○ View seller profiles with ratings, reviews, and transaction history.
+○ Verified seller badges to reduce risk.
+○ Order status updates (purchased, in-transit, delivered).
+3. Smart Delivery Tracking
+○ Clear view of estimated arrival times.
+○ Option for doorstep delivery or meet-up points.
+4. Buyer-First Features (to make the app a must-use for buyers)
+○ In-app chat for direct communication with sellers.
+○ Review & feedback system to help build a trusted pasabuy
+community.
+📋 Acceptance Criteria
+● ✅ Form validations are enforced (no empty submissions)
+● ✅ Submissions trigger a visible confirmation
+● ✅ Layout is mobile-friendly and functional across modern browsers
+● ✅ Code is organized and clean for easy handoff or iteration
+
+--- PAGE 10 ---
+
+🚀 Future Enhancements
+1. Mobile App (iOS and Android)
+2. Integrate payment or escrow flow for confirmed deals. Once an offer is
+accepted, the platform securely holds the payment in escrow. This
+ensures safety and builds trust between users. Supported payment
+methods include debit/credit cards, GCash, PayPal, and other regional
+wallets. Upon confirmation of successful delivery, the escrow is
+released to the Shop-er. Optional tipping is encouraged after a positive
+experience.
+3. GPS tracking of orders.
+4. Smart Matching between trip posts and item requests
+5. AI Auto recommend best selling products on the selected area/country
+6. Group Buying options for shared international deals
+7. Loyalty Program for top Shop-er and Pasabuy-er
+8. Smart Luggage Estimator for weight/space management
+9. Automated Pick-Up Lockers (for local deliveries)
+10. The platform monetizes through a percentage commission on
+each transaction, optional premium memberships for frequent
+Shop-er (e.g., early access to high-value requests), and paid request
+boosting for urgent or high-visibility orders. <For Phase 2>
+11. Future enhancements may include group-buying tools, a loyalty
+program for top users, smart item-matching via AI, and automated
+locker pickups for local orders. With the versatility of the combined
+Shop-er role, PasaBuy PH becomes a truly flexible, community-
+powered marketplace for sourcing goods—anytime, anywhere.
+12. Notification if the item being requested is near you, based on
+your GPS location. This notification can be customized based on the
+Shop-er’s requirements i.e. amount, weight, Pasabuy-er preferred
+meetup or delivery address, or Pasabuy-er’s rating.
+
+--- PAGE 11 ---
+
+13. Group delivery tracking: See when bulk orders will arrive and
+estimated pickup/delivery time.
+14. Dispute resolution center: Protects both buyers and sellers in
+case of problems.
+15. Referral rewards: Incentives for bringing in trusted
+buyers/sellers.
+16. Seller View additional feature:
+○ Escrow-based payment release for secure transactions.
+○ Insights and analytics (e.g., top-selling items, repeat buyers,
+peak shopping times).
+17. Buyer View additional feature:
+○ Real-time order status updates (purchased, in-transit, delivered).
+○ Smart Delivery Tracking. GPS-powered tracking of deliveries.
+Clear view of estimated arrival times.
+○ Secure escrow payments: funds are only released once the buyer
+confirms receipt.
+○ Notifications for order status, special pasabuy runs, and promos.
+18. Monetization Model
+○ Commission on each transaction
+○ Premium Shop-er subscriptions
+○ Featured request placements
+19. 💼 Monetization Model (Platform)
+● Platform commission on every completed transaction
+● Premium memberships for Shop-er 
+(Content truncated due to size limit. Use page ranges or line ranges to read remaining content)
